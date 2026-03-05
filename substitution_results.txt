@@ -1,0 +1,12 @@
+Theoretical Pattern: T(n) = Θ(n^2 log n)
+n      | Computed T(n)   | n^2 * log2(n)      | Ratio (T(n) / n^2*log2(n))
+--------------------------------------------------------------------------
+2      | 8               | 4.00               | 2.0000                   
+4      | 48              | 32.00              | 1.5000                   
+8      | 256             | 192.00             | 1.3333                   
+16     | 1280            | 1024.00            | 1.2500                   
+32     | 6144            | 5120.00            | 1.2000                   
+64     | 28672           | 24576.00           | 1.1667                   
+
+OBSERVATION:
+The ratio between computed T(n) and theoretical bound approaches 1 as n increases.
